@@ -30,11 +30,11 @@ Next, we construct the private key credentials that will be used by our code to 
 
 https://github.com/rinypanoop/saas-exercise/blob/main/screenshots/saas_5.png
 
-Step 6: Using the Google App Engine plugin, I created a new project (saas-exercise) in Eclipse.
+Step 6: Using the Google App Engine plugin, we created a new project (saas-exercise) in Eclipse.
 
 Step 7: Add Cloud Vision as a project dependency.
 
-Step 8: Using BlobStore, I implemented image upload capability.
+Step 8: Using BlobStore, we implemented image upload capability.
 
 Step 9: Used Vision API to analyze the image, retrieve labels, and present them in an HTML view.
 

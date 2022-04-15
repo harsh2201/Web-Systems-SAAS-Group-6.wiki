@@ -1,4 +1,4 @@
-Welcome to the Web-Systems-SAAS-Group-6 wiki!
+Welcome to the GROUP 6 EXERCISE SAAS
 
 by-
 
